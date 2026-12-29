@@ -3,6 +3,7 @@ import express, { Request, Response } from "express";
 import cors from "cors";
 import path from "path";
 import adminRoute from "./api/admin.js"
+import chessRoute from "./api/chess.js";
 import "./api/clearToken.js";
 import { fileURLToPath } from "url";
 
@@ -39,6 +40,7 @@ app.use(cors({
 app.use(express.json());
 
 app.use("/admin", adminRoute);
+app.use("/api/chess", chessRoute);
 
 if (isProd) {
   const buildPath = path.resolve(__dirname, "../../frontend/dist");

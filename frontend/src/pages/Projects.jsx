@@ -33,6 +33,15 @@ export default function Projects() {
       desc: "2D platformer inspired by Mario with custom physics and logic.",
       link: "/javagame",
       stack: ["Java", "Game Logic"]
+    },
+    {
+      name: "Chess Game",
+      lang: "JavaScript",
+      desc: "Play a complete game of chess against a computer with adjustable difficulty.",
+      link: "/chessgame",
+      featured: true,
+      stack: ["React", "Express", "Chess AI"],
+      internal: true
     }
   ];
 

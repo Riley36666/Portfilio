@@ -12,6 +12,7 @@ import Aboutme from "./pages/AboutMe";
 // project pages
 import Pythoncli from "./pages/projectPages/pythoncli";
 import JavaGame from "./pages/projectPages/JavaGame";
+import ChessGame from "./pages/projectPages/chessGame";
 
 function MainLayout({ children }) {
   return (
@@ -78,6 +79,12 @@ function App() {
       <Route path="/javagame" element={
         <MainLayout>
           <JavaGame />
+        </MainLayout>
+      } />
+
+      <Route path="/chessgame" element={
+        <MainLayout>
+          <ChessGame />
         </MainLayout>
       } />
     </Routes>
