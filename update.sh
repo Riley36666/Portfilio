@@ -14,6 +14,6 @@ echo "Building Building project..."
 npm run build
 
 echo "Restarting portfolio service..."
-sudo systemctl restart portfolio
+systemctl restart portfolio
 
 echo "Update complete!"
