@@ -1,6 +1,7 @@
 .env
 src/.env
 /node_modules
+package-lock.json
 src/data
 /src/__tests__/tmp_test_data
 dist
