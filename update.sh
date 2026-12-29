@@ -10,7 +10,7 @@ npm --prefix backend install
 echo "Installing frontend dependencies..."
 npm --prefix frontend install
 
-echo "Building frontend..."
+echo "Building Building project..."
 npm run build
 
 echo "Restarting portfolio service..."
