@@ -1,4 +1,19 @@
+#!/bin/bash
+set -e
+
+echo "Pulling latest changes..."
 git pull
-concurrently \"npm --prefix backend i\" \"npm --prefix frontend i\""
+
+echo "Installing backend dependencies..."
+npm --prefix backend install
+
+echo "Installing frontend dependencies..."
+npm --prefix frontend install
+
+echo "Building frontend..."
 npm run build
-systemctl restart portfolio
+
+echo "Restarting portfolio service..."
+sudo systemctl restart portfolio
+
+echo "Update complete!"
